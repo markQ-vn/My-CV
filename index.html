@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV — Nguyễn Mạnh Quỳnh</title>
+  <style>
+    :root{
+      --bg:#f0f8ff;
+      --card:#ffffff;
+      --accent:#ff6f61;
+      --muted:#555;
+      --max-width:1000px;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      padding:32px;
+      background:linear-gradient(180deg,var(--bg),#e6f7ff);
+      color:#333;
+      display:flex;
+      justify-content:center;
+      font-size:16px;
+      line-height:1.4;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:var(--max-width);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 320px 1fr;
+    }
+
+    .sidebar{
+      padding:28px 22px;
+      background:linear-gradient(180deg,#ffecd2,#fcb69f);
+      border-right:1px solid rgba(0,0,0,0.05);
+    }
+
+
+
+
+
+
+    h1{text-align:center;color:#222;margin:6px 0 2px}
+    .subtitle{text-align:center;color:var(--muted);font-size:13px;margin-bottom:18px}
+
+    .contact, .skills, .languages, .hobbies{font-size:14px;color:var(--muted);margin-bottom:20px}
+    .section-title{font: size 20px;color: blue;text-transform:uppercase;letter-spacing:1px;margin:22px 0 8px}
+
+    .skill{display:flex;justify-content:space-between;margin:8px 0}
+    .bar{height:8px;background:rgba(0,0,0,0.06);border-radius:8px;flex:1;margin-left:12px;overflow:hidden}
+    .bar i{display:block;height:100%;background:var(--accent)}
+
+    .main{padding:28px 30px 36px 32px;}
+    .hero{margin-bottom:8px}
+    .role{font-size:18px;color:var(--accent)}
+    .role2{color:  black; font-weight: bold;}
+    .summary{color:var(--muted);margin-top:6px}
+
+    .card{background:#fff;border-radius:10px;padding:16px;margin-top:10px;border:1px solid rgba(0,0,0,0.05)}
+    .item{margin-bottom:12px}
+   .sofskill{
+    font-weight: bold;
+   }
+   .achive
+   {
+        font-style: italic;
+   }
+   .cmt{
+    font-style: italic;
+   }
+    .item h3{margin:0;font-size:15px;color:#222}
+   
+    footer{display:flex;justify-content:space-between;margin-top:18px;color:var(--muted);font-size:13px}
+
+    @media(max-width:880px){.wrap{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+    
+  <div class="wrap">
+    <aside class="sidebar">
+        <img src="anh.jpg" alt="Ảnh đại diện"style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin: 10px auto; display: block;">
+      <h1>Nguyễn Mạnh Quỳnh</h1>
+      <div class="subtitle">Frontend / Full‑stack</div>
+      <div class="section-title">Liên hệ</div>
+      <div class="contact">
+        <div>Email: <a href="Email:namnhquynh07@gmail.com">namnhquynh07@gmail.com</a></div>
+        <div>Điện thoại: <a href="tel:+84378854398">0378854398</a></div>
+        <div>Địa chỉ: Tây Tựu, Hà Nội, Việt Nam</div>
+      </div>
+      <div class="section-title">Kỹ năng chuyên môn</div>
+      <div class="skills">
+        <div class="skill"><span>HTML/CSS</span><div class="bar"><i style="width:95%"></i></div></div>
+        <div class="skill"><span>JavaScript/TypeScript</span><div class="bar"><i style="width:88%"></i></div></div>
+        <div class="skill"><span>React / Vue</span><div class="bar"><i style="width:85%"></i></div></div>
+        <div class="skill"><span>Node.js</span><div class="bar"><i style="width:75%"></i></div></div>
+      </div>
+      <div class="section-title">Ngoại ngữ</div>
+      <div class="languages">
+        <div>Tiếng Anh - TOEIC 585 (2021-2024)</div>
+        <div>Tiếng Hàn - Trung cấp 4</div>
+      </div>
+      <div class="section-title">Sở thích</div>
+      <div class="hobbies">Đọc sách, Chạy bộ, Thiết kế UI, Du lịch</div>
+    </aside>
+
+    <section class="main">
+      <div class="hero">
+        <div class="role">Vị trí ứng tuyển</div>
+        <ol>
+            <li class="role2">Intern Frontend Developer</li>
+            <li class="role2">Intern NodeJS</li>
+        </ol>
+      </div>
+     
+      <div class="card">
+        <div class="section-title">Các kĩ năng mềm</div>
+       <ul>
+        <li class="sofskill">Kĩ năng quản lý và sắp xếp công việc:</li>
+        <div class="cmt">Là cán bộ lớp nhiều năm nên có kĩ năng quản lý đội nhóm tốt, bên cạnh đó cũng quản lý được các công việc của mình hợp lý, không bị trễ dealine nhiều</div>
+        <li class="sofskill">Kĩ năng giao tiếp:</li>
+        <div class="cmt">Hoà đồng, dễ gần, và làm quen với môi trường mới nhanh chóng</div>
+        <li class="sofskill">Kĩ năng tự học:</li>
+        <div class="cmt">Luôn chủ động tìm kiếm tài liệu, khóa học online và thực hành dự án nhỏ để áp dụng kiến thức mới</div>
+       </ul>
+       <div class="card">
+        <div class="section-title">Một số thành tích đạt được</div>
+        <ul>
+            <li class="achive">Gương mặt trẻ tiêu biểu cấp trường năm học 2023-2024</li>
+            <li class="achive">Đạt danh hiệu Sinh viên tiêu biểu năm học 2023-2024</li>
+            <li class="achive">Học bổng quốc tế Nitoti</li>
+        </ul>
+      <div class="card">
+        <div class="section-title">Học vấn</div>
+        <div class="item">
+          <h3>Đại học Công nghiệp Hà Nội — Kỹ thuật máy tính</h3>
+          <div class="meta">2022 - 2026</div>
+          <div>GPA: 3.3/4.0</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="section-title">Dự án</div>
+        <div class="item">
+          <h3>Hệ thống cảnh báo trẻ em bị bỏ lại trong xe ô tô</h3>
+          <div class="meta">IOT</div>
+          <ul class="bullet">
+            <li>Thiết kế và phát triển hệ thống phát hiện trẻ em bị bỏ lại trong xe ô tô thông qua nồng độ CO2 và gửi tin nhắn và cuộc gọi khẩn cấp đến người giám hộ.</li>
+            <a href="https://drive.google.com/drive/folders/1z_D4qvUNwwbV0v2D5Z0fd3Br8kYHFQSG?usp=sharing">Chi tiết dự án</a>
+          </ul>
+        </div>
+      </div>
+      <footer>
+      
+        <div>Cập nhật: 10/08/2025</div>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>
